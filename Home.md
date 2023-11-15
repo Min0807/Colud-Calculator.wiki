@@ -2,17 +2,6 @@
 
 # Server code
 
-
-import java.io.*;
-import java.net.*;
-import java.net.Socket;
-import java.net.SocketException;
-
-public class Client {
-    public static void main(String[] args) {
-        // Server's IP address
-        String serverIP = "192.168.219.127";
-        // Server's port number
         int serverPort = 6789;
 
         try (
