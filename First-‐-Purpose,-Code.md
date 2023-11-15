@@ -165,27 +165,6 @@ Implement a network application using a Server-Client architecture to perform si
         }
     }
 
-# Description
-
-## Requirement 
- • Requirement 1: Server-Client Communication <br/>
-
-Implement client and server programs using the JAVA Socket API. The client should connect to the server and receive arithmetic expressions from the user. The entered expressions are then transmitted to the server, calculated, and the results are sent back to the client for output. <br/> <br/>
-• Requirement 2: Support for Multiple Clients <br/>
-Utilize threads to implement the server, enabling it to concurrently handle multiple client connections. <br/> <br/>
-• Requirement 3: Application Layer Protocol Definition <br/>
-
-Define an ASCII-based message format for communication. Establish a protocol for command/response interactions. <br/> <br/>
-• Requirement 4: Exception Handling <br/>
-
-Implement exception handling for cases such as division or multiplication by zero and handling scenarios where more than three operands are entered.
-
-## Protocol 
-
-You have defined a simple ASCII-based custom protocol for communication between the client and server, specifically designed for arithmetic operations. Here's a summary of the protocol:
-
-You have defined a simple ASCII-based custom protocol for communication between the client and server, specifically designed for arithmetic operations. Here's a summary of the protocol:
-
 
 
 
