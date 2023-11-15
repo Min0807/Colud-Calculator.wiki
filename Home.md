@@ -3,7 +3,7 @@
 + Purpose
   + Code
     + Description
-      - Requirement
+      Requirement
 
 #P Purpose
 
