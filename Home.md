@@ -1,14 +1,14 @@
 ### Welcome to the Colud-Calculator wiki!
 
 + Purpose
-  + Server code
-    + Client code
+  + Code
+    + Description
 
 Cloud-Calculator
 Implement a network application using a Server-Client architecture to perform simple arithmetic calculations.
 
-# Server code
-
+# Code
+## Client code
         int serverPort = 6789;
 
         try (
@@ -42,7 +42,7 @@ Implement a network application using a Server-Client architecture to perform si
     }
 
 
-# Client code
+# Server code
 
     public static void main(String[] args) {
         // Default server port and IP address
