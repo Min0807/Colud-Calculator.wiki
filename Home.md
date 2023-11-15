@@ -40,7 +40,7 @@ Implement a network application using a Server-Client architecture to perform si
             e.printStackTrace();
         }
     }
-}
+
 
 # Client code
 
@@ -161,7 +161,3 @@ Implement a network application using a Server-Client architecture to perform si
             }
         }
     }
-}
-
-'''
-'''
