@@ -1,4 +1,4 @@
-````````### Welcome to the Colud-Calculator wiki!
+### Welcome to the Colud-Calculator wiki!
 
 + Purpose
   + Code (Client, Server)
