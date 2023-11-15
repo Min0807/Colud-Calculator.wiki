@@ -36,15 +36,6 @@
 }
 
 # Client code
-'''java
-import java.io.*;
-import java.net.*;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
-
-public class Server {
-    private static final int DEFAULT_PORT = 6789;
-    private static final String DEFAULT_SERVER_IP = "192.168.219.127";
 
     public static void main(String[] args) {
         // Default server port and IP address
