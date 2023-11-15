@@ -3,6 +3,9 @@
 + Purpose
   + Code
     + Description
+      - Requirement
+
+#P Purpose
 
 Cloud-Calculator
 Implement a network application using a Server-Client architecture to perform simple arithmetic calculations.
@@ -42,7 +45,7 @@ Implement a network application using a Server-Client architecture to perform si
     }
 
 
-# Server code
+## Server code
 
     public static void main(String[] args) {
         // Default server port and IP address
@@ -161,3 +164,7 @@ Implement a network application using a Server-Client architecture to perform si
             }
         }
     }
+
+# Description
+
+
