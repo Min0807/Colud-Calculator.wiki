@@ -1,6 +1,7 @@
 ### Welcome to the Colud-Calculator wiki!
 
-#Server code
+##Server code
+
 '''java
 import java.io.*;
 import java.net.*;
