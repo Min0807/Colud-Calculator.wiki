@@ -1,5 +1,6 @@
-Welcome to the Colud-Calculator wiki!
+### Welcome to the Colud-Calculator wiki!
 
+#Server code
 '''java
 import java.io.*;
 import java.net.*;
@@ -44,6 +45,7 @@ public class Client {
     }
 }
 
+#Client code
 '''java
 import java.io.*;
 import java.net.*;
