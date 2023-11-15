@@ -5,7 +5,7 @@
     + Description (Requirement, Protocol)
 
 
-#P Purpose
+# Purpose
 
 Cloud-Calculator
 Implement a network application using a Server-Client architecture to perform simple arithmetic calculations.
@@ -168,16 +168,15 @@ Implement a network application using a Server-Client architecture to perform si
 # Description
 
 ## Requirement 
- • Requirement 1: Server-Client Communication
+ • Requirement 1: Server-Client Communication <br/>
 
-Implement client and server programs using the JAVA Socket API. The client should connect to the server and receive arithmetic expressions from the user. The entered expressions are then transmitted to the server, calculated, and the results are sent back to the client for output.
+Implement client and server programs using the JAVA Socket API. The client should connect to the server and receive arithmetic expressions from the user. The entered expressions are then transmitted to the server, calculated, and the results are sent back to the client for output. <br/>
 • Requirement 2: Support for Multiple Clients
+Utilize threads to implement the server, enabling it to concurrently handle multiple client connections. <br/>
+• Requirement 3: Application Layer Protocol Definition <br/>
 
-Utilize threads to implement the server, enabling it to concurrently handle multiple client connections.
-• Requirement 3: Application Layer Protocol Definition
-
-Define an ASCII-based message format for communication. Establish a protocol for command/response interactions.
-• Requirement 4: Exception Handling
+Define an ASCII-based message format for communication. Establish a protocol for command/response interactions. <br/>
+• Requirement 4: Exception Handling <br/>
 
 Implement exception handling for cases such as division or multiplication by zero and handling scenarios where more than three operands are entered.
 
